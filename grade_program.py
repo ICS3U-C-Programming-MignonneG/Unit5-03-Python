@@ -21,37 +21,37 @@ def calc_mark(level):
     # This function calculates the mark based on the level.
     if level in ("4", "4+"):
         print("Excellent work! Keep up the good work!")
-        return range(90, 100) if level == "4+" else 90
+        return mark(90, 100) if level == "4+" else 90
     elif level == "4-":
         print("Good job! Keep up the good work!")
-        return range(85, 89)
+        return mark(85, 89)
     elif level == "3+":
         print("Good job! keep up the good work!")
-        return range(84, 86)
+        return mark(84, 86)
     elif level == "3":
         print("Good job! keep up the good work!")
-        return range(82, 84)
+        return mark(82, 84)
     elif level == "3-":
         print("Good job! keep up the good work!")
-        return range(80, 82)
+        return mark(80, 82)
     elif level == "2+":
         print("Nice try! You can do better than that!")
-        return range(75, 79)
+        return mark(75, 79)
     elif level == "2":
         print("Nice try! You can do better than that!")
-        return range(70, 74)
+        return mark(70, 74)
     elif level == "2-":
         print("Nice try! You can do better than that!")
-        return range(65, 69)
+        return mark(65, 69)
     elif level == "1+":
         print("You can do better than that!")
-        return range(62, 64)
+        return mark(62, 64)
     elif level == "1":
         print("You can do better than that!")
-        return range(55, 59)
+        return mark(55, 59)
     elif level == "1-":
         print("You can do better than that!")
-        return range(50, 54)
+        return mark(50, 54)
     else:
         print(
             "Invalid input. Please enter a valid grade level "
@@ -63,6 +63,3 @@ def calc_mark(level):
 
 
 if __name__ == "__main__":
-    main()
-
-
